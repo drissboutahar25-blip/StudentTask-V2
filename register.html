@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inscription - StudentTask</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">StudentTask</a>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-card">
+            <h1>Créer un compte</h1>
+            <p>Rejoignez StudentTask.</p>
+
+            <form id="register-form">
+                <label for="nom">Nom complet</label>
+                <input id="nom" type="text" required maxlength="100">
+
+                <label for="email">Email</label>
+                <input id="email" type="email" required>
+
+                <label for="password">Mot de passe</label>
+                <input id="password" type="password"
+                       minlength="8" required>
+
+                <button class="btn" type="submit">
+                    S'inscrire
+                </button>
+            </form>
+
+            <p id="message" role="status"></p>
+            <p>Déjà inscrit ?
+                <a href="login.html">Connexion</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/supabase.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

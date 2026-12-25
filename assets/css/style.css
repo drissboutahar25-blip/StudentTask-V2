@@ -101,3 +101,50 @@ footer {
     font-size: 13px;
   }
 }
+.auth-page {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+}
+
+.auth-card h1 {
+    font-size: 30px;
+}
+
+.auth-card label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.auth-card button {
+    width: 100%;
+    margin-top: 22px;
+}
+
+.auth-card p {
+    line-height: 1.6;
+}
+
+#message {
+    overflow-wrap: anywhere;
+}
